@@ -7,27 +7,30 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <ImageView
-        android:id="@+id/image"
+    <ImageButton
+        android:id="@+id/btnScan"
+        android:layout_width="213dp"
+        android:layout_height="74dp"
+        android:layout_marginTop="344dp"
+        android:layout_marginBottom="98dp"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toTopOf="@+id/changeImageButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/imager" />
+
+    <ImageButton
+        android:id="@+id/changeImageButton"
         android:layout_width="248dp"
         android:layout_height="100dp"
         android:layout_marginTop="400dp"
+        android:importantForAccessibility="no"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.47"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:srcCompat="@drawable/images" />
-
-    <ImageView
-        android:id="@+id/btnScan"
-        android:layout_width="213dp"
-        android:layout_height="74dp"
-        android:layout_marginTop="344dp"
-        app:layout_constraintBottom_toTopOf="@+id/image"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@drawable/imager" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
